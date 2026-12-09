@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
-import heroImg from '../../../assets/hero.png';
+// Hochskaliert (Lanczos, leicht nachgeschärft) aus assets/hero.png, Original nur 1671 px breit.
+import heroImg from '../../../assets/hero-hd.jpg';
 import Icon from '../Icon.astro';
 import { site } from '../../config/site';
 
@@ -32,8 +33,8 @@ const kennzahlen = [
       src={heroImg}
       formats={['avif', 'webp']}
       fallbackFormat="jpg"
-      quality={78}
-      widths={[640, 960, 1280, 1671]}
+      quality={88}
+      widths={[640, 960, 1280, 1920, 2560, 3200]}
       sizes="(max-width: 860px) 100vw, 100vw"
       alt="Eduard Schmal im Anzug in einem hellen Büro"
       loading="eager"
