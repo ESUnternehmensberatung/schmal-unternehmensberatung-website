@@ -9,6 +9,10 @@ fragen:
     antwort: "Ja. Die Förderrichtlinie „Förderung von Unternehmensberatungen für KMU“ wurde mit der zweiten Änderung vom 15. Oktober 2026 bis zum 31. Dezember 2028 verlängert. Für Anträge ab dem 1. Januar 2027 gelten vereinfachte Bedingungen, der Antrag läuft dann nur noch über ein ELSTER-Konto oder die BundID."
   - frage: "Wie hoch ist der BAFA-Zuschuss für eine Unternehmensberatung?"
     antwort: "Gefördert werden Beratungskosten bis 3.500 Euro. In den neuen Bundesländern (ohne Berlin und ohne Region Leipzig) sowie in den Regionen Lüneburg und Trier beträgt der Zuschuss 80 Prozent, also höchstens 2.800 Euro. Im übrigen Bundesgebiet, in Berlin und in der Region Leipzig sind es 50 Prozent, höchstens 1.750 Euro."
+  - frage: "In welchen Bundesländern gibt es 80 Prozent BAFA-Förderung?"
+    antwort: "80 Prozent gibt es in Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt und Thüringen, in Sachsen ohne die Region Leipzig (Stadt Leipzig, Landkreise Leipzig und Nordsachsen) sowie in den Regionen Lüneburg (Niedersachsen) und Trier (Rheinland-Pfalz). Berlin und die Region Leipzig erhalten 50 Prozent."
+  - frage: "Welche Kreise gehören zur Region Trier mit 80 Prozent Förderung?"
+    antwort: "Die Region Trier umfasst laut BAFA-Liste die Stadt Trier und die Landkreise Bernkastel-Wittlich, Eifelkreis Bitburg-Prüm, Trier-Saarburg und Vulkaneifel."
   - frage: "Welche Landkreise gehören zur Region Lüneburg mit 80 Prozent Förderung?"
     antwort: "Die Region Lüneburg umfasst laut BAFA-Liste die Landkreise Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden. Maßgeblich ist der Standort der beratenen Betriebsstätte."
   - frage: "Wie oft kann ein Unternehmen die BAFA-Beratungsförderung nutzen?"
@@ -44,10 +48,23 @@ Ein Rechenbeispiel aus dem BAFA-Merkblatt: Kostet eine Beratung 3.000 Euro, gibt
 
 Entscheidend ist der **Standort der beratenen Betriebsstätte**, nicht der Sitz des Beraters.
 
-- **80 Prozent (höchstens 2.800 €):** die neuen Bundesländer ohne das Land Berlin und ohne die Region Leipzig, außerdem die **Region Lüneburg** und die **Region Trier**.
-- **50 Prozent (höchstens 1.750 €):** die alten Bundesländer ohne die Regionen Lüneburg und Trier, das Land Berlin und die Region Leipzig.
+| Fördersatz | Gebiet |
+|---|---|
+| **80 %, höchstens 2.800 €** | **Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt und Thüringen** |
+| | **Sachsen** ohne die Region Leipzig |
+| | **Region Lüneburg** (Niedersachsen) |
+| | **Region Trier** (Rheinland-Pfalz) |
+| **50 %, höchstens 1.750 €** | Baden-Württemberg, Bayern, Bremen, Hamburg, Hessen, Niedersachsen ohne Region Lüneburg, Nordrhein-Westfalen, Rheinland-Pfalz ohne Region Trier, Saarland und Schleswig-Holstein |
+| | **Berlin** |
+| | **Region Leipzig** (Sachsen) |
 
-**Zur Region Lüneburg** gehören laut BAFA-Liste die Landkreise **Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden**. Ein Betrieb in Buxtehude, Winsen oder Uelzen zahlt bei einer Beratung für 3.500 Euro also nur 700 Euro selbst. Derselbe Betrieb in Hannover zahlt 1.750 Euro.
+Welche Kreise zu den drei Sonderregionen gehören, regelt das BAFA in eigenen Listen nach Postleitzahlen:
+
+- **Region Lüneburg (80 %):** die Landkreise Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden.
+- **Region Trier (80 %):** die Stadt Trier und die Landkreise Bernkastel-Wittlich, Eifelkreis Bitburg-Prüm, Trier-Saarburg und Vulkaneifel.
+- **Region Leipzig (50 %):** die Stadt Leipzig sowie die Landkreise Leipzig und Nordsachsen. Das übrige Sachsen, etwa Dresden oder Chemnitz, erhält 80 %.
+
+Ein Betrieb in Buxtehude, Winsen oder Uelzen zahlt bei einer Beratung für 3.500 Euro also nur 700 Euro selbst. Derselbe Betrieb in Hannover zahlt 1.750 Euro.
 
 ## Was sich ab 1. Januar 2027 ändert
 
@@ -133,6 +150,12 @@ Ja. Die Richtlinie wurde mit der zweiten Änderung vom 15. Oktober 2026 bis zum 
 **Wie hoch ist der BAFA-Zuschuss für eine Unternehmensberatung?**
 80 Prozent, höchstens 2.800 Euro, in den neuen Bundesländern (ohne Berlin und Region Leipzig) sowie in den Regionen Lüneburg und Trier. 50 Prozent, höchstens 1.750 Euro, im übrigen Bundesgebiet. Förderfähig sind jeweils bis zu 3.500 Euro Beratungskosten.
 
+**In welchen Bundesländern gibt es 80 Prozent?**
+In Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt und Thüringen, in Sachsen ohne die Region Leipzig sowie in den Regionen Lüneburg und Trier. Berlin und die Region Leipzig erhalten 50 Prozent.
+
+**Welche Kreise gehören zur Region Trier?**
+Die Stadt Trier und die Landkreise Bernkastel-Wittlich, Eifelkreis Bitburg-Prüm, Trier-Saarburg und Vulkaneifel.
+
 **Welche Landkreise gehören zur Region Lüneburg?**
 Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, Rotenburg (Wümme), Stade, Uelzen und Verden.
 
@@ -155,5 +178,5 @@ Netto bei Vorsteuerabzugsberechtigung, brutto ohne Vorsteuerabzug, etwa bei Klei
 - BAFA: [Merkblatt Zuschuss, Zahlung und Nachweis für Anträge ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_zuschuss_zahlung_nachweis_ab_01012027.pdf?__blob=publicationFile&v=4)
 - BAFA: [Merkblatt Beratungsinhalte und Beratungsbericht für Anträge ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_beratungsinhalte_beratungsbericht_ab_01012027.pdf?__blob=publicationFile&v=6)
 - BAFA: [Merkblatt Antragsberechtigte KMU für Anträge ab 01.01.2027, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_merkblatt_antragsberechtigte_kmu_ab_01012027.pdf?__blob=publicationFile&v=3)
-- BAFA: [Liste Region Lüneburg, PDF](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_lueneburg.pdf?__blob=publicationFile&v=2)
+- BAFA: Listen der Sonderregionen [Lüneburg](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_lueneburg.pdf?__blob=publicationFile&v=2), [Trier](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_trier.pdf?__blob=publicationFile&v=2) und [Leipzig](https://www.bafa.de/SharedDocs/Downloads/DE/Wirtschaft/unb_leipzig.pdf?__blob=publicationFile&v=2), PDF
 - Verordnung (EU) 2023/2831 über De-minimis-Beihilfen: [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/2831/oj)
