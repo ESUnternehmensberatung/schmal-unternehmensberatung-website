@@ -19,8 +19,8 @@ fragen:
     antwort: "Höchstens zwei Beratungen pro Jahr und insgesamt fünf während der Laufzeit der Richtlinie vom 1. Januar 2023 bis 31. Dezember 2028. Maßgeblich ist der Zeitpunkt der Antragstellung. Das Kontingent beginnt 2027 nicht neu."
   - frage: "Was ändert sich bei der BAFA-Beratungsförderung ab 1. Januar 2027?"
     antwort: "Der Antrag ist nur noch über ELSTER oder BundID möglich, das verpflichtende Regionalpartnergespräch entfällt, als Zahlungsnachweis reicht eine von der Bank erstellte Umsatzanzeige, und die KMU-, De-minimis- und Grundrechte-Erklärung sind in den Verwendungsnachweis integriert. Unterschrieben werden nur noch Verwendungsnachweis und Beratungsbericht."
-  - frage: "Wird eine Fördermittelberatung über das BAFA gefördert?"
-    antwort: "Nein. Beratungen, die überwiegend das Thema Fördermittel zum Inhalt haben, sind ausdrücklich ausgeschlossen. Gefördert werden Beratungen zu wirtschaftlichen, finanziellen, personellen und organisatorischen Fragen der Unternehmensführung, zum Beispiel zu Organisation, Digitalisierung, Personal oder Nachfolge."
+  - frage: "Welche Themen werden bei der BAFA-Beratungsförderung gefördert?"
+    antwort: "Gefördert werden konzeptionelle Beratungen zu allen wirtschaftlichen, finanziellen, personellen und organisatorischen Fragen der Unternehmensführung, zum Beispiel zu Organisation und Abläufen, Digitalisierung und KI, Kosten und Liquidität, Fachkräftesicherung oder Nachfolge."
   - frage: "Darf ich die Beratung schon beauftragen, bevor der Antrag bewilligt ist?"
     antwort: "Nein. Erst nach Erhalt des Informationsschreibens der Leitstelle darf die Beratung beginnen. Als Beginn zählt bereits der Abschluss des Beratungsvertrags. Wer vorher unterschreibt, erhält keinen Zuschuss."
   - frage: "Werden die Kosten netto oder brutto gefördert?"
@@ -95,7 +95,6 @@ Am Ende steht ein **schriftlicher Beratungsbericht**, den Sie und die Beraterin 
 
 Hier entstehen die meisten Missverständnisse. Nicht gefördert werden Beratungen, die
 
-- **überwiegend das Thema Fördermittel** zum Inhalt haben,
 - überwiegend Rechts- oder Versicherungsfragen oder steuerberatende Tätigkeiten betreffen, etwa Verträge, Jahresabschlüsse oder Buchführung,
 - überwiegend gutachterliche Stellungnahmen sind,
 - Vermittlung enthalten oder auf den Kauf von Waren oder Dienstleistungen des Beraters zielen (Neutralitätsgebot),
@@ -131,7 +130,7 @@ Partnerunternehmen und verbundene Unternehmen werden mitgerechnet. Neu gegründe
 ## Fünf Fehler, die den Zuschuss kosten
 
 1. **Vertrag vor dem Informationsschreiben unterschrieben.** Das ist der klassische Ausschlussgrund. Schon der Vertragsabschluss gilt als Beginn der Beratung.
-2. **Falsches Thema.** Wer eine Beratung beauftragt, die sich überwiegend um Fördermittel, Steuern oder Recht dreht, bekommt keinen Zuschuss.
+2. **Falsches Thema.** Wer eine Beratung beauftragt, die sich überwiegend um Steuern, Recht oder Buchführung dreht, bekommt keinen Zuschuss.
 3. **Zu viele Stunden.** Beratungen über 40 Stunden werden nicht gefördert, auch nicht anteilig.
 4. **Schwacher Beratungsbericht.** Ohne Analyse, Schwachstellen und konkrete Umsetzungsschritte lehnt das BAFA ab.
 5. **KMU-Status falsch eingeschätzt.** Verbundene Unternehmen und Partnerunternehmen zählen mit.
@@ -140,7 +139,7 @@ Partnerunternehmen und verbundene Unternehmen werden mitgerechnet. Neu gegründe
 
 Planen Sie die geförderte Beratung **vor** der nächsten größeren Entscheidung: vor der Softwareeinführung, vor der Nachfolge, vor dem Kreditgespräch. Dann wird aus dem Zuschuss eine bessere Entscheidung und nicht nur ein Rabatt. Und richten Sie ELSTER oder BundID jetzt ein, damit der erste Antrag 2027 nicht daran hängt.
 
-Für BAFA-geförderte Beratungen arbeite ich mit der **Prospero Beratungsgesellschaft** aus Hamburg zusammen, einem beim BAFA gelisteten Beratungsunternehmen. Prospero bringt die Erfahrung mit dem Förderverfahren mit, ich die Erfahrung mit Digitalisierung, KI und Prozessen. Welche Förderprogramme zu Ihrem Vorhaben passen, zeigt der kostenlose Fördermittelbericht auf [fördermittel-finder.de](https://fördermittel-finder.de/).
+Für BAFA-geförderte Beratungen arbeite ich mit der **Prospero Beratungsgesellschaft mbH** aus Hamburg zusammen, einem beim BAFA gelisteten Beratungsunternehmen. Prospero bringt die Erfahrung mit dem Förderverfahren mit, ich die Erfahrung mit Digitalisierung, KI und Prozessen. Welche Förderprogramme zu Ihrem Vorhaben passen, zeigt der kostenlose Fördermittelbericht auf [fördermittel-finder.de](https://fördermittel-finder.de/).
 
 ## Häufige Fragen
 
@@ -162,8 +161,8 @@ Celle, Cuxhaven, Harburg, Heidekreis, Lüchow-Dannenberg, Lüneburg, Osterholz, 
 **Wie oft kann ein Unternehmen die Förderung nutzen?**
 Höchstens zweimal pro Jahr und fünfmal in der gesamten Laufzeit von 2023 bis 2028. Maßgeblich ist das Datum des Antrags.
 
-**Wird eine Fördermittelberatung über das BAFA gefördert?**
-Nein. Beratungen, die überwiegend das Thema Fördermittel behandeln, sind ausgeschlossen.
+**Welche Themen werden gefördert?**
+Konzeptionelle Beratungen zu allen wirtschaftlichen, finanziellen, personellen und organisatorischen Fragen der Unternehmensführung, zum Beispiel zu Organisation, Digitalisierung und KI, Kosten und Liquidität, Fachkräftesicherung oder Nachfolge.
 
 **Darf ich die Beratung schon beauftragen, bevor der Antrag durch ist?**
 Nein. Erst das Informationsschreiben der Leitstelle abwarten, dann den Vertrag unterschreiben.
