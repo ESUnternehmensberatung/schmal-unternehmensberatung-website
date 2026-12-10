@@ -140,7 +140,7 @@ Partnerunternehmen und verbundene Unternehmen werden mitgerechnet. Neu gegründe
 
 Planen Sie die geförderte Beratung **vor** der nächsten größeren Entscheidung: vor der Softwareeinführung, vor der Nachfolge, vor dem Kreditgespräch. Dann wird aus dem Zuschuss eine bessere Entscheidung und nicht nur ein Rabatt. Und richten Sie ELSTER oder BundID jetzt ein, damit der erste Antrag 2027 nicht daran hängt.
 
-Für BAFA-geförderte Beratungen arbeite ich mit der **Prospero Beratungsgesellschaft** aus Hamburg zusammen, einem beim BAFA gelisteten Beratungsunternehmen. Prospero bringt die Erfahrung mit dem Förderverfahren mit, ich die Erfahrung mit Digitalisierung, KI und Prozessen. Welche Förderprogramme zu Ihrem Vorhaben passen, zeigt der kostenlose Fördermittelbericht auf [fördermittel-finder.de](https://fördermittel-finder.de/).
+Für BAFA-geförderte Beratungen arbeite ich mit der **Prospero Beratungsgesellschaft mbH** aus Hamburg zusammen, einem beim BAFA gelisteten Beratungsunternehmen. Prospero bringt die Erfahrung mit dem Förderverfahren mit, ich die Erfahrung mit Digitalisierung, KI und Prozessen. Welche Förderprogramme zu Ihrem Vorhaben passen, zeigt der kostenlose Fördermittelbericht auf [fördermittel-finder.de](https://fördermittel-finder.de/).
 
 ## Häufige Fragen
 
