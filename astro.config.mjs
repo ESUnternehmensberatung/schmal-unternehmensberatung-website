@@ -23,6 +23,8 @@ export default defineConfig({
     '/ki-starttag/': '/ki-schulung/',
     '/concierge/': '/',
     '/empfehlung/': '/angebot/',
+    // Black-Friday-Aktion endete am 06.12.2026.
+    '/black-friday/': '/ki-schulung/',
   },
   integrations: [sitemap({ filter: (page) => hatBlog || !page.includes('/blog/') })],
 });

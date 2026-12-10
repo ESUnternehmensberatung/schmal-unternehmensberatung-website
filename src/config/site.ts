@@ -16,7 +16,7 @@ export const site = {
   owner: 'Eduard Schmal',
   legal: 'Schmal Unternehmensberatung, Inhaber Eduard Schmal',
   category: 'Unternehmensberatung',
-  claim: 'Digitale Transformation für Mittelstand und freie Berufe',
+  claim: 'KI-Beratung und digitale Transformation für Mittelstand und freie Berufe',
   url: 'https://schmal-unternehmensberatung.de',
   email,
   phone: '+49 1522 685 95 24',
@@ -32,7 +32,7 @@ export const site = {
     whitepaper: url('/whitepaper/'),
     kiSchulung: url('/ki-schulung/'),
     // Bewertungsprofile (verlinkt unter den Kundenstimmen bei den Ergebnissen).
-    provenExpert: 'https://www.provenexpert.com/de-de/es-unternehmensberatung/',
+    provenExpert: 'https://www.provenexpert.com/de-de/schmal-unternehmensberatung/',
     googleProfil: 'https://maps.google.com/?cid=3350734573139222131',
     linkedin: 'https://www.linkedin.com/in/eduard-schmal-998611253',
   },

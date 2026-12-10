@@ -43,3 +43,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # IndexNow: meldet nach jedem Deploy alle URLs aus der Sitemap an Bing, Yandex u. a.
+  # (Bing speist Copilot und Teile der ChatGPT-Websuche). Schlüsseldatei liegt in public/.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: URLs an IndexNow melden
+        env:
+          HOST: schmal-unternehmensberatung.de
+          KEY: 179f02971ca2a81ea14e6182b9e90453
+        run: |
+          sleep 60
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          host, key = os.environ['HOST'], os.environ['KEY']
+          base = f'https://{host}'
+          idx = urllib.request.urlopen(f'{base}/sitemap-index.xml').read().decode()
+          urls = []
+          for sm in re.findall(r'<loc>(.*?)</loc>', idx):
+              urls += re.findall(r'<loc>(.*?)</loc>', urllib.request.urlopen(sm).read().decode())
+          body = json.dumps({'host': host, 'key': key, 'keyLocation': f'{base}/{key}.txt', 'urlList': urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+          with urllib.request.urlopen(req) as r:
+              print('IndexNow', r.status, len(urls), 'URLs')
+          PY

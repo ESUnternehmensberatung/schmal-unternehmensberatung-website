@@ -1,6 +1,6 @@
 # Schmal Unternehmensberatung
 
-> Eduard Schmal ist Unternehmensberater und unterstützt den Mittelstand, familiengeführte KMU, Versicherer und Versicherungsbüros (Agenturen, Maklerbüros), Kanzleien, Steuerberatungen und Arztpraxen bei der digitalen Transformation und Einführung von KI-Lösungen: vor Ort in Hamburg und Niedersachsen, remote in ganz Deutschland. Sitz: Eyendorf bei Lüneburg.
+> Eduard Schmal ist Unternehmensberater für KI-Beratung und digitale Transformation (früher unter dem Namen „ES | Unternehmensberatung“) und unterstützt den Mittelstand, familiengeführte KMU, Versicherer und Versicherungsbüros (Agenturen, Maklerbüros), Kanzleien, Steuerberatungen und Arztpraxen bei der digitalen Transformation und Einführung von KI-Lösungen: vor Ort in Hamburg und Niedersachsen, remote in ganz Deutschland. Sitz: Eyendorf bei Lüneburg.
 
 Ansatz: Zuerst prüfen, was im Unternehmen schon vorhanden ist (Bordmittel wie Microsoft 365, ERP, Telefonanlage), dann schnelle, messbare Verbesserungen (Quick Wins) umsetzen und daraus ein System aufbauen, das im Alltag weiterläuft. 20 Jahre Führungs- und Prozesserfahrung, davon 17 Jahre als Führungskraft und Manager in der Versicherungsbranche, unter anderem Aufbau eines zentralen Servicebereichs mit fast 50 Mitarbeitenden und Einführung eines internen Weiterbildungsprogramms bei einem Versicherer. Qualifikationen: Fachwirt für Versicherungen und Finanzen (IHK), MBA mit Schwerpunkt Digital Innovation, Manager für angewandte KI-Transformation (IHK), IHK-Dozent. Erlaubnisse nach §§ 34d und 34i GewO.
 
@@ -38,10 +38,11 @@ Auf Google, unter anderem: „Besonders überzeugt haben die klaren Analysen, pr
 - [Blog: Fachartikel zu KI, Digitalisierung und Krisenfrüherkennung](https://schmal-unternehmensberatung.de/blog/)
 - [KI-Pflicht nach Art. 4 AI Act: Was KMU jetzt tun müssen](https://schmal-unternehmensberatung.de/blog/ki-pflicht-art-4-ai-act/)
 - [KI-Schulung mit IDD-Weiterbildungsstunden: zwei Pflichten in einem Termin](https://schmal-unternehmensberatung.de/blog/ki-schulung-mit-idd-weiterbildungsstunden/)
+- [BAFA-Beratungsförderung 2027: bis zu 80 % Zuschuss, verlängert bis Ende 2028](https://schmal-unternehmensberatung.de/blog/bafa-beratungsfoerderung-2027/)
 - [Whitepaper: 5 Gründe, warum KI-Projekte im Mittelstand scheitern](https://schmal-unternehmensberatung.de/whitepaper/)
 - [Impressum](https://schmal-unternehmensberatung.de/impressum/)
 - [Datenschutz](https://schmal-unternehmensberatung.de/datenschutz/)
-- [Bewertungen auf ProvenExpert](https://www.provenexpert.com/de-de/es-unternehmensberatung/)
+- [Bewertungen auf ProvenExpert](https://www.provenexpert.com/de-de/schmal-unternehmensberatung/)
 - [Google-Unternehmensprofil](https://maps.google.com/?cid=3350734573139222131)
 - [LinkedIn: Eduard Schmal](https://www.linkedin.com/in/eduard-schmal-998611253)
 

@@ -73,7 +73,9 @@ const jsonLd = {
       '@type': 'ProfessionalService',
       '@id': `${site.url}/#unternehmen`,
       name: site.name,
-      slogan: 'Digitale Transformation für Mittelstand und freie Berufe',
+      // Früherer Auftritt hieß „ES | Unternehmensberatung“: hilft Suchmaschinen, alt und neu zusammenzuführen.
+      alternateName: ['ES Unternehmensberatung', 'ES | Unternehmensberatung'],
+      slogan: 'KI-Beratung und digitale Transformation für Mittelstand und freie Berufe',
       description:
         'Ich bin Unternehmensberater und unterstütze den Mittelstand, Versicherer und Versicherungsbüros, Kanzleien, Steuerberatungen und Arztpraxen bei der digitalen Transformation und Einführung von KI-Lösungen: vor Ort in Hamburg und Niedersachsen, remote in ganz Deutschland. Consulting, Coaching und Training mit Fokus auf vorhandenen Systemen (Bordmitteln) und schnellen, messbaren Ergebnissen.',
       url: site.url,
@@ -143,9 +145,9 @@ const jsonLd = {
 };
 ---
 <Base
-  title={`Digitale Transformation für Mittelstand und freie Berufe | ${site.name}`}
-  description="Unternehmensberater für Mittelstand, Versicherer und Versicherungsbüros, Kanzleien, Steuerberatungen und Arztpraxen: digitale Transformation und KI-Einführung. Vor Ort in Hamburg und Niedersachsen, remote bundesweit."
-  keywords={[...themen, ...zielgruppen, 'Unternehmensberatung', 'Eyendorf', 'Lüneburg', 'Unternehmensberater Lüneburg', 'Hamburg', 'Niedersachsen']}
+  title={`KI-Beratung für Mittelstand & freie Berufe in Hamburg und Lüneburg | ${site.name}`}
+  description="KI-Beratung und digitale Transformation für Mittelstand, Versicherer und Versicherungsbüros, Kanzleien, Steuerberatungen und Arztpraxen. Vor Ort in Hamburg, Lüneburg und Niedersachsen, remote bundesweit. Kostenfreie Quick-Win-Analyse."
+  keywords={[...themen, ...zielgruppen, 'Unternehmensberatung', 'Eyendorf', 'Lüneburg', 'Unternehmensberater Lüneburg', 'KI-Beratung', 'KI-Berater', 'KI-Beratung Hamburg', 'KI-Beratung Lüneburg', 'Hamburg', 'Niedersachsen']}
 >
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <Hero />
