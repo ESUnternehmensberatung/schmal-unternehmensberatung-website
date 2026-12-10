@@ -32,6 +32,8 @@ const blog = defineCollection({
       produkt: z.string().optional(),
       datum: z.coerce.date(),
       entwurf: z.boolean().default(false),
+      // Optional: Fragen und Antworten für FAQPage-JSON-LD (AEO). Im Text sichtbar halten.
+      fragen: z.array(z.object({ frage: z.string(), antwort: z.string() })).optional(),
     })
     .refine((d) => d.kategorie !== 'concierge' || !!d.produkt, {
       message: 'Concierge-Artikel brauchen das Feld "produkt".',

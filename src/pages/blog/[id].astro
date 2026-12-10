@@ -26,6 +26,17 @@ const jsonLd = {
   publisher: { '@type': 'ProfessionalService', '@id': `${site.url}/#unternehmen`, name: site.name },
   image: `${site.url}/og-image.png`,
 };
+const faqLd = a.data.fragen?.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: a.data.fragen.map((f) => ({
+        '@type': 'Question',
+        name: f.frage,
+        acceptedAnswer: { '@type': 'Answer', text: f.antwort },
+      })),
+    }
+  : null;
 ---
 <Text
   title={`${a.data.title} | ${site.name}`}
@@ -34,6 +45,7 @@ const jsonLd = {
   meta={fachartikel ? `Fachartikel von Eduard Schmal, ${datum}` : `${a.data.produkt}, ${datum}`}
 >
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  {faqLd && <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
   {
     fachartikel ? (
       <p slot="vorspann" class="hinweis">
